@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Library Management</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📚 Library Management System</h1>
+
+    <!-- Add Book -->
+
+    <div class="form">
+
+        <input
+            type="text"
+            id="bookName"
+            placeholder="Enter Book Name">
+
+        <input
+            type="text"
+            id="author"
+            placeholder="Enter Author Name">
+
+        <button onclick="addBook()">
+
+            Add Book
+
+        </button>
+
+    </div>
+
+    <!-- Available Books -->
+
+    <h2>Available Books</h2>
+
+    <div id="availableBooks" class="grid">
+
+    </div>
+
+    <!-- Borrowed Books -->
+
+    <h2>Borrowed Books</h2>
+
+    <div id="borrowedBooks" class="grid">
+
+    </div>
+
+    <!-- Returned Books -->
+
+    <h2>Returned Books</h2>
+
+    <div id="returnedBooks" class="grid">
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
